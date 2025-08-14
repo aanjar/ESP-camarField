@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="public/css/style.css">
+</head>
+<body class="dashboard-page-body">
+    <div class="header">
+        <div class="logo-container">
+            <img src="public/images/skkmigas-logo.png" alt="SKK Migas Logo" class="logo-header">
+            <img src="public/images/prima-energy-logo.png" alt="Prima Energy Logo" class="logo-header">
+        </div>
+        </div>
+    <div id="status-bar" class="status-bar">
+        <span class="status-dot connected"></span>
+        <span id="connected-device-name">Terhubung ke Perangkat</span>
+    </div>
+    <div class="container">
+        <h1>Dashboard</h1>
+        <p>Lihat status perangkat dan pilih aksi.</p>
+        <div class="display-card">
+            <div class="display-title">CAMAR FIELD TELAH BEROPERASI SELAMA</div>
+            <div class="display-value"><span id="hari-operasi-value">0</span> HARI</div>
+            <div class="display-status">TANPA LOS TIME ACCIDENT</div>
+            <div class="separator"></div>
+            <div class="display-table">
+                <div class="table-row table-header">
+                    <span>PERSONAL ONBOARD</span>
+                    <span>PERSONEL</span>
+                </div>
+                <div class="table-row">
+                    <span>PRIMA ENERGY</span>
+                    <span id="prima-energy-value">0</span>
+                </div>
+                <div class="table-row">
+                    <span>CONTRACTOR</span>
+                    <span id="contractor-value">0</span>
+                </div>
+                <div class="table-row total">
+                    <span>TOTAL</span>
+                    <span id="total-onboard-value">0</span>
+                </div>
+            </div>
+            <div class="separator"></div>
+            <div class="display-title">COMM. MAN HOURS</div>
+            <div class="display-value"><span id="man-hours-value">0</span> HOURS</div>
+        </div>
+        <div class="dashboard-buttons">
+            <a href="input-data.html" class="btn primary">Input Data</a>
+            <button id="start-btn" class="btn primary hidden">Start</button>
+            <button id="reset-btn" class="btn danger">Reset</button>
+            <a href="report.html" class="btn secondary">Report</a>
+        </div>
+    </div>
+    <div id="custom-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <h3 id="modal-title"></h3>
+            <p id="modal-message"></p>
+            <div id="modal-buttons" class="modal-buttons">
+                <button id="modal-ok-btn" class="btn primary">OK</button>
+                <button id="modal-cancel-btn" class="btn secondary hidden">Batal</button>
+            </div>
+        </div>
+    </div>
+    <script src="public/js/global.js"></script>
+    <script src="public/js/dashboard.js"></script>
+</body>
+</html>

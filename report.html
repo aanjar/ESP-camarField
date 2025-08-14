@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report</title>
+    <link rel="stylesheet" href="public/css/style.css">
+</head>
+<body class="dashboard-page-body">
+    <div class="header">
+        <div class="logo-container">
+            <img src="public/images/skkmigas-logo.png" alt="SKK Migas Logo" class="logo-header">
+            <img src="public/images/prima-energy-logo.png" alt="Prima Energy Logo" class="logo-header">
+        </div>
+        </div>
+    <div id="status-bar" class="status-bar">
+        <span class="status-dot connected"></span>
+        <span id="connected-device-name">Terhubung ke Perangkat</span>
+    </div>
+    <div class="container">
+        <div class="button-group" style="justify-content: flex-start; margin-bottom: 20px;">
+            <a href="dashboard.html" class="btn secondary">Kembali ke Dashboard</a>
+        </div>
+        <h1>Laporan Riwayat Data</h1>
+        <p>Lihat data historis dari perangkat, diurutkan berdasarkan tanggal.</p>
+        <form id="report-filter-form" class="report-filter-form">
+            <div class="form-group">
+                <label for="start-date">Tanggal Mulai:</label>
+                <input type="date" id="start-date" name="start-date">
+            </div>
+            <div class="form-group">
+                <label for="end-date">Tanggal Akhir:</label>
+                <input type="date" id="end-date" name="end-date">
+            </div>
+            <div class="button-group">
+                <button type="submit" class="btn primary">Filter</button>
+                <button type="button" id="csv-export-btn" class="btn secondary">Export CSV</button>
+                <button type="button" id="pdf-export-btn" class="btn danger">Export PDF</button>
+            </div>
+        </form>
+        <div id="report-table-container">
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.25/jspdf.plugin.autotable.min.js"></script>
+    <script src="public/js/global.js"></script>
+    <script src="public/js/report.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect to IoT Display</title>
+    <link rel="stylesheet" href="public/css/style.css">
+</head>
+<body class="connect-page-body">
+    <div class="container connect-page">
+        <h1>Welcome to IoT Display Control Panel</h1>
+        <p>Silakan hubungkan HP Anda ke jaringan Wi-Fi perangkat.</p>
+        
+        <a href="dashboard.html" class="btn primary">Lanjutkan ke Dashboard</a>
+
+        <div id="status" class="status-message"></div>
+    </div>
+    <div id="custom-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <h3 id="modal-title"></h3>
+            <p id="modal-message"></p>
+            <div id="modal-buttons" class="modal-buttons">
+                <button id="modal-ok-btn" class="btn primary">OK</button>
+                <button id="modal-cancel-btn" class="btn secondary hidden">Batal</button>
+            </div>
+        </div>
+    </div>
+    <script src="public/js/global.js"></script>
+</body>
+</html>
